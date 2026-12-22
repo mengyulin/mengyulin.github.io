@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-22 二 17:55 -->
+<!-- 2026-12-22 二 18:07 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Newton&#x2013;Raphson 法計算梯形渠道正規水深</title>
@@ -63,32 +63,32 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orgbf5ad3a">1. 教學目標</a></li>
-<li><a href="#orgfd58ac8">2. 正規水深問題</a></li>
-<li><a href="#org3d59ba8">3. Newton&#x2013;Raphson 法</a></li>
-<li><a href="#org3144849">4. \(F(y)\) 的導數</a></li>
-<li><a href="#org8fe31bd">5. 梯形渠道的幾何關係</a></li>
-<li><a href="#org07d7138">6. 計算流程整理</a></li>
-<li><a href="#org748ccf3">7. 例題</a></li>
-<li><a href="#org70a2b6f">8. 例題解答</a>
+<li><a href="#org62e275a">1. 教學目標</a></li>
+<li><a href="#org40641e1">2. 正規水深問題</a></li>
+<li><a href="#org3d3321f">3. Newton&#x2013;Raphson 法</a></li>
+<li><a href="#org4cd61af">4. \(F(y)\) 的導數</a></li>
+<li><a href="#org1b61e77">5. 梯形渠道的幾何關係</a></li>
+<li><a href="#orgbb44892">6. 計算流程整理</a></li>
+<li><a href="#org4641c8c">7. 例題</a></li>
+<li><a href="#orgde497ed">8. 例題解答</a>
 <ul>
-<li><a href="#org9be0213">8.1. Step 1：寫出幾何關係</a></li>
-<li><a href="#org07b9bde">8.2. Step 2：寫出 \(F(y)\)</a></li>
-<li><a href="#org3cccd61">8.3. Step 3：寫出 \(F'(y)\)</a></li>
-<li><a href="#org1c0e967">8.4. Step 4：選擇初始值</a></li>
-<li><a href="#org99d1f9e">8.5. Step 5：第一次迭代</a></li>
-<li><a href="#org60bd40c">8.6. Step 6：繼續迭代</a></li>
+<li><a href="#orgde3fd2b">8.1. Step 1：寫出幾何關係</a></li>
+<li><a href="#org14e99fe">8.2. Step 2：寫出 \(F(y)\)</a></li>
+<li><a href="#org8ae09d2">8.3. Step 3：寫出 \(F'(y)\)</a></li>
+<li><a href="#org5bb18b6">8.4. Step 4：選擇初始值</a></li>
+<li><a href="#orgece1481">8.5. Step 5：第一次迭代</a></li>
+<li><a href="#org34778f7">8.6. Step 6：繼續迭代</a></li>
 </ul>
 </li>
-<li><a href="#org0e4b2c9">9. 與 try and error 方法的比較</a></li>
-<li><a href="#org5f14e74">10. 與 Fenton 直接迭代法的比較</a></li>
-<li><a href="#org63e310b">11. 結論</a></li>
-<li><a href="#org208fb22">12. 參考資料</a></li>
+<li><a href="#org47423f2">9. 與 try and error 方法的比較</a></li>
+<li><a href="#org444b879">10. 與 Fenton 直接迭代法的比較</a></li>
+<li><a href="#org4dacb98">11. 結論</a></li>
+<li><a href="#org1edb759">12. 參考資料</a></li>
 </ul>
 </div>
 </div>
-<div id="outline-container-orgbf5ad3a" class="outline-2">
-<h2 id="orgbf5ad3a"><span class="section-number-2">1.</span> 教學目標</h2>
+<div id="outline-container-org62e275a" class="outline-2">
+<h2 id="org62e275a"><span class="section-number-2">1.</span> 教學目標</h2>
 <div class="outline-text-2" id="text-1">
 <p>
 本講義說明如何使用 Newton&#x2013;Raphson 法計算梯形渠道的正規水深
@@ -126,8 +126,8 @@ F(y)=0,
 </ul>
 </div>
 </div>
-<div id="outline-container-orgfd58ac8" class="outline-2">
-<h2 id="orgfd58ac8"><span class="section-number-2">2.</span> 正規水深問題</h2>
+<div id="outline-container-org40641e1" class="outline-2">
+<h2 id="org40641e1"><span class="section-number-2">2.</span> 正規水深問題</h2>
 <div class="outline-text-2" id="text-2">
 <p>
 公制 Manning 公式為
@@ -192,8 +192,8 @@ F(y_n)=0
 </p>
 </div>
 </div>
-<div id="outline-container-org3d59ba8" class="outline-2">
-<h2 id="org3d59ba8"><span class="section-number-2">3.</span> Newton&#x2013;Raphson 法</h2>
+<div id="outline-container-org3d3321f" class="outline-2">
+<h2 id="org3d3321f"><span class="section-number-2">3.</span> Newton&#x2013;Raphson 法</h2>
 <div class="outline-text-2" id="text-3">
 <p>
 Newton&#x2013;Raphson 法的迭代公式為
@@ -221,8 +221,8 @@ y_{i+1} = y_i - \frac{F(y_i)}{F'(y_i)}.
 </p>
 </div>
 </div>
-<div id="outline-container-org3144849" class="outline-2">
-<h2 id="org3144849"><span class="section-number-2">4.</span> \(F(y)\) 的導數</h2>
+<div id="outline-container-org4cd61af" class="outline-2">
+<h2 id="org4cd61af"><span class="section-number-2">4.</span> \(F(y)\) 的導數</h2>
 <div class="outline-text-2" id="text-4">
 <p>
 因為
@@ -319,8 +319,8 @@ F'(y) = \frac{5}{3} B R^{2/3} - \frac{2}{3} R^{5/3}\frac{dP}{dy}.
 </p>
 </div>
 </div>
-<div id="outline-container-org8fe31bd" class="outline-2">
-<h2 id="org8fe31bd"><span class="section-number-2">5.</span> 梯形渠道的幾何關係</h2>
+<div id="outline-container-org1b61e77" class="outline-2">
+<h2 id="org1b61e77"><span class="section-number-2">5.</span> 梯形渠道的幾何關係</h2>
 <div class="outline-text-2" id="text-5">
 <p>
 對梯形渠道，若底寬為 \(b\)，單側邊坡為 \(m\)，水深為 \(y\)，則水面寬為
@@ -404,8 +404,8 @@ F'(y) = \frac{5}{3} B(y) R(y)^{2/3} - \frac{2}{3} R(y)^{5/3} \left[
 </p>
 </div>
 </div>
-<div id="outline-container-org07d7138" class="outline-2">
-<h2 id="org07d7138"><span class="section-number-2">6.</span> 計算流程整理</h2>
+<div id="outline-container-orgbb44892" class="outline-2">
+<h2 id="orgbb44892"><span class="section-number-2">6.</span> 計算流程整理</h2>
 <div class="outline-text-2" id="text-6">
 <p>
 使用一般計算機或試算表時，可按照下列步驟：
@@ -509,8 +509,8 @@ F'(y) = \frac{5}{3} B(y) R(y)^{2/3} - \frac{2}{3} R(y)^{5/3} \left[
 </ol>
 </div>
 </div>
-<div id="outline-container-org748ccf3" class="outline-2">
-<h2 id="org748ccf3"><span class="section-number-2">7.</span> 例題</h2>
+<div id="outline-container-org4641c8c" class="outline-2">
+<h2 id="org4641c8c"><span class="section-number-2">7.</span> 例題</h2>
 <div class="outline-text-2" id="text-7">
 <p>
 一梯形渠道之底寬為
@@ -567,12 +567,12 @@ Q=15.0~\mathrm{m^3/s}.
 </p>
 </div>
 </div>
-<div id="outline-container-org70a2b6f" class="outline-2">
-<h2 id="org70a2b6f"><span class="section-number-2">8.</span> 例題解答</h2>
+<div id="outline-container-orgde497ed" class="outline-2">
+<h2 id="orgde497ed"><span class="section-number-2">8.</span> 例題解答</h2>
 <div class="outline-text-2" id="text-8">
 </div>
-<div id="outline-container-org9be0213" class="outline-3">
-<h3 id="org9be0213"><span class="section-number-3">8.1.</span> Step 1：寫出幾何關係</h3>
+<div id="outline-container-orgde3fd2b" class="outline-3">
+<h3 id="orgde3fd2b"><span class="section-number-3">8.1.</span> Step 1：寫出幾何關係</h3>
 <div class="outline-text-3" id="text-8-1">
 <p>
 本題中
@@ -657,8 +657,8 @@ R = \frac{A}{P}.
 </p>
 </div>
 </div>
-<div id="outline-container-org07b9bde" class="outline-3">
-<h3 id="org07b9bde"><span class="section-number-3">8.2.</span> Step 2：寫出 \(F(y)\)</h3>
+<div id="outline-container-org14e99fe" class="outline-3">
+<h3 id="org14e99fe"><span class="section-number-3">8.2.</span> Step 2：寫出 \(F(y)\)</h3>
 <div class="outline-text-3" id="text-8-2">
 <p>
 本題中
@@ -701,8 +701,8 @@ F(y) = A R^{2/3} - 5.625.
 </p>
 </div>
 </div>
-<div id="outline-container-org3cccd61" class="outline-3">
-<h3 id="org3cccd61"><span class="section-number-3">8.3.</span> Step 3：寫出 \(F'(y)\)</h3>
+<div id="outline-container-org8ae09d2" class="outline-3">
+<h3 id="org8ae09d2"><span class="section-number-3">8.3.</span> Step 3：寫出 \(F'(y)\)</h3>
 <div class="outline-text-3" id="text-8-3">
 <p>
 梯形渠道中
@@ -735,8 +735,8 @@ F'(y) = \frac{5}{3}B R^{2/3} - \frac{2}{3}R^{5/3}(3.6056).
 </p>
 </div>
 </div>
-<div id="outline-container-org1c0e967" class="outline-3">
-<h3 id="org1c0e967"><span class="section-number-3">8.4.</span> Step 4：選擇初始值</h3>
+<div id="outline-container-org5bb18b6" class="outline-3">
+<h3 id="org5bb18b6"><span class="section-number-3">8.4.</span> Step 4：選擇初始值</h3>
 <div class="outline-text-3" id="text-8-4">
 <p>
 Newton&#x2013;Raphson 法需要先指定一個初始值。為了與前面介紹的 Fenton
@@ -836,8 +836,8 @@ y_0=1.4581~\mathrm{m}
 </p>
 </div>
 </div>
-<div id="outline-container-org99d1f9e" class="outline-3">
-<h3 id="org99d1f9e"><span class="section-number-3">8.5.</span> Step 5：第一次迭代</h3>
+<div id="outline-container-orgece1481" class="outline-3">
+<h3 id="orgece1481"><span class="section-number-3">8.5.</span> Step 5：第一次迭代</h3>
 <div class="outline-text-3" id="text-8-5">
 <p>
 當
@@ -954,8 +954,8 @@ y_1 \approx 1.2996~\mathrm{m}.
 </p>
 </div>
 </div>
-<div id="outline-container-org60bd40c" class="outline-3">
-<h3 id="org60bd40c"><span class="section-number-3">8.6.</span> Step 6：繼續迭代</h3>
+<div id="outline-container-org34778f7" class="outline-3">
+<h3 id="org34778f7"><span class="section-number-3">8.6.</span> Step 6：繼續迭代</h3>
 <div class="outline-text-3" id="text-8-6">
 <p>
 繼續使用 Newton&#x2013;Raphson 公式
@@ -1050,8 +1050,8 @@ y_n\approx 1.289~\mathrm{m}
 </div>
 </div>
 </div>
-<div id="outline-container-org0e4b2c9" class="outline-2">
-<h2 id="org0e4b2c9"><span class="section-number-2">9.</span> 與 try and error 方法的比較</h2>
+<div id="outline-container-org47423f2" class="outline-2">
+<h2 id="org47423f2"><span class="section-number-2">9.</span> 與 try and error 方法的比較</h2>
 <div class="outline-text-2" id="text-9">
 <p>
 try and error 方法是：
@@ -1108,8 +1108,8 @@ y_n\approx 1.289~\mathrm{m}.
 </p>
 </div>
 </div>
-<div id="outline-container-org5f14e74" class="outline-2">
-<h2 id="org5f14e74"><span class="section-number-2">10.</span> 與 Fenton 直接迭代法的比較</h2>
+<div id="outline-container-org444b879" class="outline-2">
+<h2 id="org444b879"><span class="section-number-2">10.</span> 與 Fenton 直接迭代法的比較</h2>
 <div class="outline-text-2" id="text-10">
 <p>
 Fenton 直接迭代法將 Manning 公式整理成
@@ -1200,8 +1200,8 @@ Newton&#x2013;Raphson 法則通常更有效率。
 </p>
 </div>
 </div>
-<div id="outline-container-org63e310b" class="outline-2">
-<h2 id="org63e310b"><span class="section-number-2">11.</span> 結論</h2>
+<div id="outline-container-org4dacb98" class="outline-2">
+<h2 id="org4dacb98"><span class="section-number-2">11.</span> 結論</h2>
 <div class="outline-text-2" id="text-11">
 <p>
 Newton&#x2013;Raphson 法可有效求解 Manning 正規水深問題。可定義
@@ -1238,8 +1238,8 @@ y_{i+1} = y_i - \frac{F(y_i)}{F'(y_i)}
 </p>
 </div>
 </div>
-<div id="outline-container-org208fb22" class="outline-2">
-<h2 id="org208fb22"><span class="section-number-2">12.</span> 參考資料</h2>
+<div id="outline-container-org1edb759" class="outline-2">
+<h2 id="org1edb759"><span class="section-number-2">12.</span> 參考資料</h2>
 <div class="outline-text-2" id="text-12">
 <ul class="org-ul">
 <li>M. Hanif Chaudhry, <i>Open-Channel Flow</i>, 4-4 Computation of Normal Depth.</li>
@@ -1249,7 +1249,7 @@ y_{i+1} = y_i - \frac{F(y_i)}{F'(y_i)}
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: Meng-Yu Lin</p>
-<p class="date">Created: 2026-12-22 二 17:55</p>
+<p class="date">Created: 2026-12-22 二 18:07</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

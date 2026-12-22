@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-22 二 17:55 -->
+<!-- 2026-12-22 二 18:07 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Water Waves</title>
@@ -63,15 +63,15 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org3ca7c4d">1. Limits of Wave Theories (Matlab Code)</a>
+<li><a href="#orgbf39b8c">1. Limits of Wave Theories (Matlab Code)</a>
 <ul>
-<li><a href="#org8663c97">1.1. Graph proposed by Le Méhauté</a></li>
-<li><a href="#org1f660a5">1.2. Matlab code</a>
+<li><a href="#org2c08d3b">1.1. Graph proposed by Le Méhauté</a></li>
+<li><a href="#org8f87eea">1.2. Matlab code</a>
 <ul>
-<li><a href="#org9f12b48">1.2.1. Source</a></li>
-<li><a href="#org9f9f762">1.2.2. Brief introduction of the code</a></li>
-<li><a href="#org0da0eb1">1.2.3. Notes</a></li>
-<li><a href="#orgae58213">1.2.4. Result</a></li>
+<li><a href="#orgc534582">1.2.1. Source</a></li>
+<li><a href="#org7fcc90e">1.2.2. Brief introduction of the code</a></li>
+<li><a href="#org38ba038">1.2.3. Notes</a></li>
+<li><a href="#org542525a">1.2.4. Result</a></li>
 </ul>
 </li>
 </ul>
@@ -79,39 +79,39 @@
 </ul>
 </div>
 </div>
-<div id="outline-container-org3ca7c4d" class="outline-2">
-<h2 id="org3ca7c4d"><span class="section-number-2">1.</span> Limits of Wave Theories (Matlab Code)</h2>
+<div id="outline-container-orgbf39b8c" class="outline-2">
+<h2 id="orgbf39b8c"><span class="section-number-2">1.</span> Limits of Wave Theories (Matlab Code)</h2>
 <div class="outline-text-2" id="text-1">
 </div>
-<div id="outline-container-org8663c97" class="outline-3">
-<h3 id="org8663c97"><span class="section-number-3">1.1.</span> Graph proposed by Le Méhauté</h3>
+<div id="outline-container-org2c08d3b" class="outline-3">
+<h3 id="org2c08d3b"><span class="section-number-3">1.1.</span> Graph proposed by Le Méhauté</h3>
 <div class="outline-text-3" id="text-1-1">
 <p>
-Fig. <a href="#orga78b6f9">2</a> shows the graph proposed by Le Méhauté indicating the validity of various wave theories. 
+Fig. <a href="#org307f63b">2</a> shows the graph proposed by Le Méhauté indicating the validity of various wave theories. 
 </p>
 
 
-<div id="org6e5d2fb" class="figure">
+<div id="orgff11a4e" class="figure">
 <p><img src="./figs/LimitsWaveTheories.png" alt="LimitsWaveTheories.png" width="600" />
 </p>
 <p><span class="figure-number">Figure 1: </span>Limits of validity for various wave theories (Le Méhauté, B., 2013. An introduction to hydrodynamics and water waves. Springer Science &amp; Business Media, p. 205).</p>
 </div>
 </div>
 </div>
-<div id="outline-container-org1f660a5" class="outline-3">
-<h3 id="org1f660a5"><span class="section-number-3">1.2.</span> Matlab code</h3>
+<div id="outline-container-org8f87eea" class="outline-3">
+<h3 id="org8f87eea"><span class="section-number-3">1.2.</span> Matlab code</h3>
 <div class="outline-text-3" id="text-1-2">
 </div>
-<div id="outline-container-org9f12b48" class="outline-4">
-<h4 id="org9f12b48"><span class="section-number-4">1.2.1.</span> Source</h4>
+<div id="outline-container-orgc534582" class="outline-4">
+<h4 id="orgc534582"><span class="section-number-4">1.2.1.</span> Source</h4>
 <div class="outline-text-4" id="text-1-2-1">
 <p>
 Brooklynn Byford (2023). Non-Linear Wave Solver Function (<a href="https://www.mathworks.com/matlabcentral/fileexchange/67106-non-linear-wave-solver-function">https://www.mathworks.com/matlabcentral/fileexchange/67106-non-linear-wave-solver-function</a>), MATLAB Central File Exchange. Retrieved February 23, 2023.
 </p>
 </div>
 </div>
-<div id="outline-container-org9f9f762" class="outline-4">
-<h4 id="org9f9f762"><span class="section-number-4">1.2.2.</span> Brief introduction of the code</h4>
+<div id="outline-container-org7fcc90e" class="outline-4">
+<h4 id="org7fcc90e"><span class="section-number-4">1.2.2.</span> Brief introduction of the code</h4>
 <div class="outline-text-4" id="text-1-2-2">
 <p>
 The source code and the corresponding data files can be downloaded <a href="https://www.dropbox.com/s/x0x8ey70o9awg6a/NonLinearWaveSolver.zip?dl=0">here</a>.
@@ -143,8 +143,8 @@ function[graph,xpoint,ypoint]= NonLinearWaveSolver(height,period,depth)
 </div>
 </div>
 </div>
-<div id="outline-container-org0da0eb1" class="outline-4">
-<h4 id="org0da0eb1"><span class="section-number-4">1.2.3.</span> Notes</h4>
+<div id="outline-container-org38ba038" class="outline-4">
+<h4 id="org38ba038"><span class="section-number-4">1.2.3.</span> Notes</h4>
 <div class="outline-text-4" id="text-1-2-3">
 <ol class="org-ol">
 <li>The original code is with BG units, and has been modified into SI units.</li>
@@ -168,11 +168,11 @@ Outputs are
 </ol>
 </div>
 </div>
-<div id="outline-container-orgae58213" class="outline-4">
-<h4 id="orgae58213"><span class="section-number-4">1.2.4.</span> Result</h4>
+<div id="outline-container-org542525a" class="outline-4">
+<h4 id="org542525a"><span class="section-number-4">1.2.4.</span> Result</h4>
 <div class="outline-text-4" id="text-1-2-4">
 
-<div id="orga78b6f9" class="figure">
+<div id="org307f63b" class="figure">
 <p><img src="./figs/matlab_limits_waves.png" alt="matlab_limits_waves.png" width="600" />
 </p>
 <p><span class="figure-number">Figure 2: </span>Limits of validity for various wave theories.</p>
@@ -184,7 +184,7 @@ Outputs are
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: Meng-Yu Lin</p>
-<p class="date">Created: 2026-12-22 二 17:55</p>
+<p class="date">Created: 2026-12-22 二 18:07</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>
