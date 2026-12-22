@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-22 二 18:07 -->
+<!-- 2026-12-22 二 18:15 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>梯形渠道臨界水深之試誤計算</title>
@@ -63,23 +63,23 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org92d2a0d">1. 教學目標</a></li>
-<li><a href="#org1b8b3e3">2. 題目</a></li>
-<li><a href="#org63279b6">3. 梯形渠道的幾何關係</a></li>
-<li><a href="#orgc2418b7">4. 臨界流條件</a></li>
-<li><a href="#org993bf02">5. 第一次粗略試算</a></li>
-<li><a href="#orgd718084">6. 縮小範圍</a></li>
-<li><a href="#org5a42eb3">7. 繼續用二分法逼近</a></li>
-<li><a href="#org756c511">8. 給學生的計算流程</a></li>
-<li><a href="#org43240cf">9. 為什麼可以用正負號判斷？</a></li>
-<li><a href="#orgda31582">10. 教學提醒</a></li>
-<li><a href="#org1b1407b">11. 常見錯誤</a></li>
-<li><a href="#orgc3da013">12. 課後練習</a></li>
+<li><a href="#orgac5e30b">1. 教學目標</a></li>
+<li><a href="#org1caa7df">2. 題目</a></li>
+<li><a href="#org417c2a0">3. 梯形渠道的幾何關係</a></li>
+<li><a href="#org39f4a6a">4. 臨界流條件</a></li>
+<li><a href="#orgc11b319">5. 第一次粗略試算</a></li>
+<li><a href="#orgb0b6853">6. 縮小範圍</a></li>
+<li><a href="#org5e9f4ea">7. 繼續用二分法逼近</a></li>
+<li><a href="#orgb76b116">8. 給學生的計算流程</a></li>
+<li><a href="#org5db7e52">9. 為什麼可以用正負號判斷？</a></li>
+<li><a href="#org09235c0">10. 教學提醒</a></li>
+<li><a href="#org5988e9e">11. 常見錯誤</a></li>
+<li><a href="#org19b2432">12. 課後練習</a></li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org92d2a0d" class="outline-2">
-<h2 id="org92d2a0d"><span class="section-number-2">1.</span> 教學目標</h2>
+<div id="outline-container-orgac5e30b" class="outline-2">
+<h2 id="orgac5e30b"><span class="section-number-2">1.</span> 教學目標</h2>
 <div class="outline-text-2" id="text-1">
 <p>
 本講義說明如何使用一般計算機，以試誤法（try and error）或二分法
@@ -107,8 +107,8 @@
 </ul>
 </div>
 </div>
-<div id="outline-container-org1b8b3e3" class="outline-2">
-<h2 id="org1b8b3e3"><span class="section-number-2">2.</span> 題目</h2>
+<div id="outline-container-org1caa7df" class="outline-2">
+<h2 id="org1caa7df"><span class="section-number-2">2.</span> 題目</h2>
 <div class="outline-text-2" id="text-2">
 <p>
 一梯形渠道之底寬為
@@ -155,8 +155,8 @@ g=9.81~\mathrm{m/s^2}.
 </p>
 </div>
 </div>
-<div id="outline-container-org63279b6" class="outline-2">
-<h2 id="org63279b6"><span class="section-number-2">3.</span> 梯形渠道的幾何關係</h2>
+<div id="outline-container-org417c2a0" class="outline-2">
+<h2 id="org417c2a0"><span class="section-number-2">3.</span> 梯形渠道的幾何關係</h2>
 <div class="outline-text-2" id="text-3">
 <p>
 若水深為 \(y\)，則水面寬為
@@ -237,8 +237,8 @@ A=2.0y+1.5y^2.
 </p>
 </div>
 </div>
-<div id="outline-container-orgc2418b7" class="outline-2">
-<h2 id="orgc2418b7"><span class="section-number-2">4.</span> 臨界流條件</h2>
+<div id="outline-container-org39f4a6a" class="outline-2">
+<h2 id="org39f4a6a"><span class="section-number-2">4.</span> 臨界流條件</h2>
 <div class="outline-text-2" id="text-4">
 <p>
 一般渠道的臨界流條件可寫為
@@ -324,8 +324,8 @@ f(y)=
 </p>
 </div>
 </div>
-<div id="outline-container-org993bf02" class="outline-2">
-<h2 id="org993bf02"><span class="section-number-2">5.</span> 第一次粗略試算</h2>
+<div id="outline-container-orgc11b319" class="outline-2">
+<h2 id="orgc11b319"><span class="section-number-2">5.</span> 第一次粗略試算</h2>
 <div class="outline-text-2" id="text-5">
 <p>
 先猜幾個水深，計算 \(B\)、\(A\)、\(f(y)\)。
@@ -417,8 +417,8 @@ f(1.10) < 0.
 </p>
 </div>
 </div>
-<div id="outline-container-orgd718084" class="outline-2">
-<h2 id="orgd718084"><span class="section-number-2">6.</span> 縮小範圍</h2>
+<div id="outline-container-orgb0b6853" class="outline-2">
+<h2 id="orgb0b6853"><span class="section-number-2">6.</span> 縮小範圍</h2>
 <div class="outline-text-2" id="text-6">
 <p>
 接著試中間值
@@ -505,8 +505,8 @@ f(1.05) < 0,
 </p>
 </div>
 </div>
-<div id="outline-container-org5a42eb3" class="outline-2">
-<h2 id="org5a42eb3"><span class="section-number-2">7.</span> 繼續用二分法逼近</h2>
+<div id="outline-container-org5e9f4ea" class="outline-2">
+<h2 id="org5e9f4ea"><span class="section-number-2">7.</span> 繼續用二分法逼近</h2>
 <div class="outline-text-2" id="text-7">
 <p>
 繼續在目前的區間內試算。每次選擇區間中間附近的水深，重新計算
@@ -637,8 +637,8 @@ y_c \approx 1.048~\mathrm{m}
 </p>
 </div>
 </div>
-<div id="outline-container-org756c511" class="outline-2">
-<h2 id="org756c511"><span class="section-number-2">8.</span> 給學生的計算流程</h2>
+<div id="outline-container-orgb76b116" class="outline-2">
+<h2 id="orgb76b116"><span class="section-number-2">8.</span> 給學生的計算流程</h2>
 <div class="outline-text-2" id="text-8">
 <p>
 使用一般計算機時，可按照以下步驟：
@@ -677,8 +677,8 @@ y_c \approx 1.048~\mathrm{m}
 </ol>
 </div>
 </div>
-<div id="outline-container-org43240cf" class="outline-2">
-<h2 id="org43240cf"><span class="section-number-2">9.</span> 為什麼可以用正負號判斷？</h2>
+<div id="outline-container-org5db7e52" class="outline-2">
+<h2 id="org5db7e52"><span class="section-number-2">9.</span> 為什麼可以用正負號判斷？</h2>
 <div class="outline-text-2" id="text-9">
 <p>
 我們要求的是
@@ -718,8 +718,8 @@ f(y)=0.
 </p>
 </div>
 </div>
-<div id="outline-container-orgda31582" class="outline-2">
-<h2 id="orgda31582"><span class="section-number-2">10.</span> 教學提醒</h2>
+<div id="outline-container-org09235c0" class="outline-2">
+<h2 id="org09235c0"><span class="section-number-2">10.</span> 教學提醒</h2>
 <div class="outline-text-2" id="text-10">
 <p>
 梯形渠道與矩形渠道最大的差異是：
@@ -770,8 +770,8 @@ B,\quad A,\quad f(y).
 </ul>
 </div>
 </div>
-<div id="outline-container-org1b1407b" class="outline-2">
-<h2 id="org1b1407b"><span class="section-number-2">11.</span> 常見錯誤</h2>
+<div id="outline-container-org5988e9e" class="outline-2">
+<h2 id="org5988e9e"><span class="section-number-2">11.</span> 常見錯誤</h2>
 <div class="outline-text-2" id="text-11">
 <ol class="org-ol">
 <li>將水面寬 \(B\) 誤用為底寬 \(b\)。</li>
@@ -790,8 +790,8 @@ B,\quad A,\quad f(y).
 </ol>
 </div>
 </div>
-<div id="outline-container-orgc3da013" class="outline-2">
-<h2 id="orgc3da013"><span class="section-number-2">12.</span> 課後練習</h2>
+<div id="outline-container-org19b2432" class="outline-2">
+<h2 id="org19b2432"><span class="section-number-2">12.</span> 課後練習</h2>
 <div class="outline-text-2" id="text-12">
 <p>
 一梯形渠道底寬為
@@ -864,7 +864,7 @@ g=9.81~\mathrm{m/s^2}.
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: Meng-Yu Lin</p>
-<p class="date">Created: 2026-12-22 二 18:07</p>
+<p class="date">Created: 2026-12-22 二 18:15</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

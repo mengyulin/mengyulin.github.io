@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-22 二 18:07 -->
+<!-- 2026-12-22 二 18:15 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Introduction to Finite Volume Method</title>
@@ -63,78 +63,78 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org25de984">1. 偏微分方程式 (PDE) 簡介</a>
+<li><a href="#org4dce9a5">1. 偏微分方程式 (PDE) 簡介</a>
 <ul>
-<li><a href="#org412f2e8">1.1. 流體力學的控制方程式</a></li>
-<li><a href="#orgb0259f4">1.2. PDE 的分類</a></li>
-<li><a href="#org6a108e7">1.3. 常見 PDE 範例</a></li>
-<li><a href="#org8bd35cf">1.4. 雙曲線型 PDE 範例：Wave Equation</a></li>
-<li><a href="#org65876e3">1.5. 拋物線 PDE 範例：Diffusion Equation</a></li>
-<li><a href="#org7f347cc">1.6. 橢圓型 PDE 範例：Laplace Equation</a></li>
-<li><a href="#org4926bf6">1.7. Navier-Stokes Equations 的分類</a></li>
-<li><a href="#orgdf300bc">1.8. 為何分類重要？</a></li>
+<li><a href="#orga5b516c">1.1. 流體力學的控制方程式</a></li>
+<li><a href="#org6577fb6">1.2. PDE 的分類</a></li>
+<li><a href="#org2e04d76">1.3. 常見 PDE 範例</a></li>
+<li><a href="#orgf9f49fc">1.4. 雙曲線型 PDE 範例：Wave Equation</a></li>
+<li><a href="#org69b839a">1.5. 拋物線 PDE 範例：Diffusion Equation</a></li>
+<li><a href="#org2abdac0">1.6. 橢圓型 PDE 範例：Laplace Equation</a></li>
+<li><a href="#org999c974">1.7. Navier-Stokes Equations 的分類</a></li>
+<li><a href="#org8df44d0">1.8. 為何分類重要？</a></li>
 </ul>
 </li>
-<li><a href="#org59edeff">2. 離散方法</a>
+<li><a href="#orgdbd62b5">2. 離散方法</a>
 <ul>
-<li><a href="#org685299d">2.1. 為何需要離散化？</a></li>
-<li><a href="#org0f5420b">2.2. 有限差分離散化（Finite Difference Discretization）</a></li>
-<li><a href="#orgd394c99">2.3. 常見離散方法比較</a>
+<li><a href="#orgc5b204a">2.1. 為何需要離散化？</a></li>
+<li><a href="#org4598d2a">2.2. 有限差分離散化（Finite Difference Discretization）</a></li>
+<li><a href="#orgf1848c9">2.3. 常見離散方法比較</a>
 <ul>
-<li><a href="#org1e268aa">2.3.1. FTCS (Forward-Time Central-Space)</a></li>
-<li><a href="#org3a911d4">2.3.2. Lax-Friedrichs (LF) 方法</a></li>
-<li><a href="#org092ba36">2.3.3. Upwind 方法（迎風格式）</a></li>
-<li><a href="#org4dcd45b">2.3.4. Lax-Wendroff 方法</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><a href="#orgb447426">3. 有限體積法 (Finite Volume Method)</a>
-<ul>
-<li><a href="#org399db4b">3.1. FVM vs. FDM</a></li>
-</ul>
-</li>
-<li><a href="#org086aec9">4. CFL 條件之實例說明</a>
-<ul>
-<li><a href="#orgb9c2146">4.1. CFL 條件（Courant-Friedrichs-Lewy Condition）</a></li>
-<li><a href="#org1908efc">4.2. 一維對流問題</a></li>
-<li><a href="#org6e0ee2d">4.3. 數值方法</a></li>
-<li><a href="#org603f2aa">4.4. Python 程式碼範例</a></li>
-<li><a href="#org69f4c58">4.5. 討論</a>
-<ul>
-<li><a href="#orga616fe6">4.5.1. 一階 Upwind/FTBS 方法的誤差形式</a></li>
-<li><a href="#orgb72b910">4.5.2. 結論</a></li>
-<li><a href="#org9595357">4.5.3. 延伸問題</a></li>
-</ul>
-</li>
-<li><a href="#orge2e193f">4.6. FTBS 數值擴散項之推導</a>
-<ul>
-<li><a href="#org1a989a6">4.6.1. 步驟 1：泰勒展開時間與空間項</a></li>
-<li><a href="#orgb671085">4.6.2. 步驟 2：代入 FTBS 離散式</a></li>
-<li><a href="#org6a8c916">4.6.3. 結論：Modified Equation</a></li>
-<li><a href="#org87ee59e">4.6.4. 小結</a></li>
+<li><a href="#org570af8d">2.3.1. FTCS (Forward-Time Central-Space)</a></li>
+<li><a href="#org573211b">2.3.2. Lax-Friedrichs (LF) 方法</a></li>
+<li><a href="#org6b0cd84">2.3.3. Upwind 方法（迎風格式）</a></li>
+<li><a href="#org0508691">2.3.4. Lax-Wendroff 方法</a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li><a href="#org7c52113">5. 教學影片</a></li>
-<li><a href="#org15defee">6. FVM 進階 (待修訂)</a>
+<li><a href="#org0da359f">3. 有限體積法 (Finite Volume Method)</a>
 <ul>
-<li><a href="#org1de06b6">6.1. Godunov 方法概述（Godunov Method）</a>
-<ul>
-<li><a href="#org62de378">6.1.1. 特點與優點：**</a></li>
-<li><a href="#org3600b6b">6.1.2. 低階情況：**</a></li>
-<li><a href="#org175fdab">6.1.3. 實作考量：**</a></li>
+<li><a href="#org95e8794">3.1. FVM vs. FDM</a></li>
 </ul>
 </li>
-<li><a href="#org61bcaa4">6.2. 提升精度的方法（Toward Higher Order Accuracy）</a></li>
-<li><a href="#org05185fd">6.3. 說明補充：多維問題中的 CFL 條件**</a></li>
-<li><a href="#orgf4ae359">6.4. 非線性守恆律：以 Burgers' 方程為例（Nonlinear Conservation Law）</a>
+<li><a href="#org90073ed">4. CFL 條件之實例說明</a>
 <ul>
-<li><a href="#orgb79bf24">6.4.1. 特性與物理解釋：**</a></li>
-<li><a href="#orgb07f12b">6.4.2. 解法：Godunov 方法的應用：**</a></li>
-<li><a href="#org3f5fdad">6.4.3. 初始條件示例：**</a></li>
-<li><a href="#org2139c1b">6.4.4. 觀察重點：**</a></li>
+<li><a href="#org97e8123">4.1. CFL 條件（Courant-Friedrichs-Lewy Condition）</a></li>
+<li><a href="#org78fd7cf">4.2. 一維對流問題</a></li>
+<li><a href="#org12df736">4.3. 數值方法</a></li>
+<li><a href="#org3d96d44">4.4. Python 程式碼範例</a></li>
+<li><a href="#orgedf7feb">4.5. 討論</a>
+<ul>
+<li><a href="#org6f7f635">4.5.1. 一階 Upwind/FTBS 方法的誤差形式</a></li>
+<li><a href="#org774d93c">4.5.2. 結論</a></li>
+<li><a href="#org1fa9fc8">4.5.3. 延伸問題</a></li>
+</ul>
+</li>
+<li><a href="#org84118ce">4.6. FTBS 數值擴散項之推導</a>
+<ul>
+<li><a href="#org8c8f11e">4.6.1. 步驟 1：泰勒展開時間與空間項</a></li>
+<li><a href="#orgae22fe9">4.6.2. 步驟 2：代入 FTBS 離散式</a></li>
+<li><a href="#org3ae65c8">4.6.3. 結論：Modified Equation</a></li>
+<li><a href="#orgb396d86">4.6.4. 小結</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#orgfaf8549">5. 教學影片</a></li>
+<li><a href="#orged52db1">6. FVM 進階 (待修訂)</a>
+<ul>
+<li><a href="#org5033734">6.1. Godunov 方法概述（Godunov Method）</a>
+<ul>
+<li><a href="#orgfb4609c">6.1.1. 特點與優點：**</a></li>
+<li><a href="#orgca0fd49">6.1.2. 低階情況：**</a></li>
+<li><a href="#org9c7c23f">6.1.3. 實作考量：**</a></li>
+</ul>
+</li>
+<li><a href="#org6eb56bf">6.2. 提升精度的方法（Toward Higher Order Accuracy）</a></li>
+<li><a href="#org3caa8b3">6.3. 說明補充：多維問題中的 CFL 條件**</a></li>
+<li><a href="#org6cc2862">6.4. 非線性守恆律：以 Burgers' 方程為例（Nonlinear Conservation Law）</a>
+<ul>
+<li><a href="#orge6fdd6d">6.4.1. 特性與物理解釋：**</a></li>
+<li><a href="#org6274c4b">6.4.2. 解法：Godunov 方法的應用：**</a></li>
+<li><a href="#org9f2f650">6.4.3. 初始條件示例：**</a></li>
+<li><a href="#orgd4caafe">6.4.4. 觀察重點：**</a></li>
 </ul>
 </li>
 </ul>
@@ -142,12 +142,12 @@
 </ul>
 </div>
 </div>
-<div id="outline-container-org25de984" class="outline-2">
-<h2 id="org25de984"><span class="section-number-2">1.</span> 偏微分方程式 (PDE) 簡介</h2>
+<div id="outline-container-org4dce9a5" class="outline-2">
+<h2 id="org4dce9a5"><span class="section-number-2">1.</span> 偏微分方程式 (PDE) 簡介</h2>
 <div class="outline-text-2" id="text-1">
 </div>
-<div id="outline-container-org412f2e8" class="outline-3">
-<h3 id="org412f2e8"><span class="section-number-3">1.1.</span> 流體力學的控制方程式</h3>
+<div id="outline-container-orga5b516c" class="outline-3">
+<h3 id="orga5b516c"><span class="section-number-3">1.1.</span> 流體力學的控制方程式</h3>
 <div class="outline-text-3" id="text-1-1">
 <p>
 在計算流體力學 (Computational Fluid Dynamics, CFD) 中，常見的控制方程式是偏微分方程式 (Partial Differential Equations, PDEs)，例如 Navier Stokes equations:
@@ -170,8 +170,8 @@
 </p>
 </div>
 </div>
-<div id="outline-container-orgb0259f4" class="outline-3">
-<h3 id="orgb0259f4"><span class="section-number-3">1.2.</span> PDE 的分類</h3>
+<div id="outline-container-org6577fb6" class="outline-3">
+<h3 id="org6577fb6"><span class="section-number-3">1.2.</span> PDE 的分類</h3>
 <div class="outline-text-3" id="text-1-2">
 <p>
 PDE 的分類主要基於其判別式（discriminant）。針對二階線性 PDE：
@@ -238,8 +238,8 @@ A \frac{\partial^2 u}{\partial x^2} + B \frac{\partial^2 u}{\partial x \partial 
 </table>
 </div>
 </div>
-<div id="outline-container-org6a108e7" class="outline-3">
-<h3 id="org6a108e7"><span class="section-number-3">1.3.</span> 常見 PDE 範例</h3>
+<div id="outline-container-org2e04d76" class="outline-3">
+<h3 id="org2e04d76"><span class="section-number-3">1.3.</span> 常見 PDE 範例</h3>
 <div class="outline-text-3" id="text-1-3">
 <ul class="org-ul">
 <li><p>
@@ -290,8 +290,8 @@ A \frac{\partial^2 u}{\partial x^2} + B \frac{\partial^2 u}{\partial x \partial 
 </ul>
 </div>
 </div>
-<div id="outline-container-org8bd35cf" class="outline-3">
-<h3 id="org8bd35cf"><span class="section-number-3">1.4.</span> 雙曲線型 PDE 範例：Wave Equation</h3>
+<div id="outline-container-orgf9f49fc" class="outline-3">
+<h3 id="orgf9f49fc"><span class="section-number-3">1.4.</span> 雙曲線型 PDE 範例：Wave Equation</h3>
 <div class="outline-text-3" id="text-1-4">
 <p>
 考慮一維波動方程式：
@@ -336,7 +336,7 @@ u(x,t) = \frac{1}{2} \left[ f(x - ct) + f(x + ct) \right] + \frac{1}{2c} \int_{x
 </ul>
 
 <p>
-特徵線的物理意義是：初始擾動會沿著 \(x = x_0 \pm ct\) 傳播，也就是以速率 \(c\) 向左右兩側移動 (圖 <a href="#org1160f18">1</a>)。
+特徵線的物理意義是：初始擾動會沿著 \(x = x_0 \pm ct\) 傳播，也就是以速率 \(c\) 向左右兩側移動 (圖 <a href="#org5c68445">1</a>)。
 這表示：
 </p>
 <ul class="org-ul">
@@ -346,7 +346,7 @@ u(x,t) = \frac{1}{2} \left[ f(x - ct) + f(x + ct) \right] + \frac{1}{2c} \int_{x
 </ul>
 
 
-<div id="org1160f18" class="figure">
+<div id="org5c68445" class="figure">
 <p><img src="./figs/WaveEq.gif" alt="WaveEq.gif" width="600" />
 </p>
 <p><span class="figure-number">Figure 1: </span>波動方程式之解與特徵線。</p>
@@ -362,19 +362,19 @@ u(x,t) = \frac{1}{2} \left[ f(x - ct) + f(x + ct) \right] + \frac{1}{2c} \int_{x
 </ul>
 
 <p>
-雙曲型 PDE 常與無耗散的傳播問題相關聯。當其特徵線為實數（如圖 <a href="#org72295ee">2</a> 所示）時，表示解函數 \(u\) 在某一點 P 處所受到的擾動，只會影響特徵線所包圍的區域 CPD 中的解；反過來說，P 點的解也只會受到位於區域 APB 的擾動所影響。此外，若初始條件設定在 \(t = 0\) 的時刻（即圖 <a href="#org72295ee">2</a> 中的 AB 線上），這些初始條件就足以唯一決定點 P 的解。
+雙曲型 PDE 常與無耗散的傳播問題相關聯。當其特徵線為實數（如圖 <a href="#orgee8da16">2</a> 所示）時，表示解函數 \(u\) 在某一點 P 處所受到的擾動，只會影響特徵線所包圍的區域 CPD 中的解；反過來說，P 點的解也只會受到位於區域 APB 的擾動所影響。此外，若初始條件設定在 \(t = 0\) 的時刻（即圖 <a href="#orgee8da16">2</a> 中的 AB 線上），這些初始條件就足以唯一決定點 P 的解。
 </p>
 
 
-<div id="org72295ee" class="figure">
+<div id="orgee8da16" class="figure">
 <p><img src="./figs/Domain_Hyperbolic.jpg" alt="Domain_Hyperbolic.jpg" width="500" />
 </p>
 <p><span class="figure-number">Figure 2: </span>波動方程式之特徵線與影響區域。</p>
 </div>
 </div>
 </div>
-<div id="outline-container-org65876e3" class="outline-3">
-<h3 id="org65876e3"><span class="section-number-3">1.5.</span> 拋物線 PDE 範例：Diffusion Equation</h3>
+<div id="outline-container-org69b839a" class="outline-3">
+<h3 id="org69b839a"><span class="section-number-3">1.5.</span> 拋物線 PDE 範例：Diffusion Equation</h3>
 <div class="outline-text-3" id="text-1-5">
 <p>
 考慮一維擴散方程式，其中 \(D\) 為擴散係數：
@@ -469,7 +469,7 @@ plt.savefig("diffusion.png")
 </div>
 
 
-<div id="orgda85531" class="figure">
+<div id="org9163133" class="figure">
 <p><img src="./figs/diffusion.png" alt="diffusion.png" width="800px" />
 </p>
 <p><span class="figure-number">Figure 3: </span>擴散方程式之解 \(u(x,t)\) 隨時間之擴散情形。</p>
@@ -480,19 +480,19 @@ plt.savefig("diffusion.png")
 </p>
 
 <p>
-拋物線型問題的典型特徵是其解隨時間向前推進，同時在空間中呈現擴散特性。因此若在圖 <a href="#org3b6b6a2">4</a> 中的點 P 處施加擾動，則該擾動會影響所有 \(t \geq t_i\) 的計算域區域。然而擾動的強度會隨著離開 P 的距離迅速衰減。
+拋物線型問題的典型特徵是其解隨時間向前推進，同時在空間中呈現擴散特性。因此若在圖 <a href="#orged246da">4</a> 中的點 P 處施加擾動，則該擾動會影響所有 \(t \geq t_i\) 的計算域區域。然而擾動的強度會隨著離開 P 的距離迅速衰減。
 </p>
 
 
-<div id="org3b6b6a2" class="figure">
+<div id="orged246da" class="figure">
 <p><img src="./figs/Domain_Parabolic.jpg" alt="Domain_Parabolic.jpg" width="600" />
 </p>
 <p><span class="figure-number">Figure 4: </span>拋物線型 PDE 的計算區域。</p>
 </div>
 </div>
 </div>
-<div id="outline-container-org7f347cc" class="outline-3">
-<h3 id="org7f347cc"><span class="section-number-3">1.6.</span> 橢圓型 PDE 範例：Laplace Equation</h3>
+<div id="outline-container-org2abdac0" class="outline-3">
+<h3 id="org2abdac0"><span class="section-number-3">1.6.</span> 橢圓型 PDE 範例：Laplace Equation</h3>
 <div class="outline-text-3" id="text-1-6">
 <p>
 最簡單的橢圓型 PDE 範例為不可壓縮勢流 (potential flow) 之控制方程式 Laplce equation:
@@ -552,7 +552,7 @@ plt.savefig("laplace_analytical.png")
 </div>
 
 
-<div id="org8933f1c" class="figure">
+<div id="orgd50ac07" class="figure">
 <p><img src="./figs/laplace_analytical.png" alt="laplace_analytical.png" width="600px" />
 </p>
 <p><span class="figure-number">Figure 5: </span>解析解 \( \phi(x,y) = \sin(\pi x)\, e^{-\pi y} \) 在單位方形內的分佈情形。</p>
@@ -567,11 +567,11 @@ plt.savefig("laplace_analytical.png")
 </p>
 
 <p>
-橢圓型 PDE 最重要的特徵之一是：當在某一內部點 P（如圖 <a href="#org058b614">6</a> 所示）引入一個微小擾動時，這個擾動會影響整個計算域中的所有點。雖然距離 P 越遠，擾動的影響程度會逐漸減弱，但它仍舊是全域性影響。這意味著，在求解橢圓型問題時，必須考慮整個計算區域的邊界條件與整體配置。
+橢圓型 PDE 最重要的特徵之一是：當在某一內部點 P（如圖 <a href="#org6e88359">6</a> 所示）引入一個微小擾動時，這個擾動會影響整個計算域中的所有點。雖然距離 P 越遠，擾動的影響程度會逐漸減弱，但它仍舊是全域性影響。這意味著，在求解橢圓型問題時，必須考慮整個計算區域的邊界條件與整體配置。
 </p>
 
 
-<div id="org058b614" class="figure">
+<div id="org6e88359" class="figure">
 <p><img src="./figs/Domain_Elliptic.jpg" alt="Domain_Elliptic.jpg" width="600" />
 </p>
 <p><span class="figure-number">Figure 6: </span>橢圓型 PDE 的計算區域。</p>
@@ -587,8 +587,8 @@ plt.savefig("laplace_analytical.png")
 </p>
 </div>
 </div>
-<div id="outline-container-org4926bf6" class="outline-3">
-<h3 id="org4926bf6"><span class="section-number-3">1.7.</span> Navier-Stokes Equations 的分類</h3>
+<div id="outline-container-org999c974" class="outline-3">
+<h3 id="org999c974"><span class="section-number-3">1.7.</span> Navier-Stokes Equations 的分類</h3>
 <div class="outline-text-3" id="text-1-7">
 <p>
 Navier-Stokes 方程式為非線性二階偏微分方程，其分類依據具體條件而定：
@@ -609,8 +609,8 @@ Navier-Stokes 方程式為非線性二階偏微分方程，其分類依據具體
 </p>
 </div>
 </div>
-<div id="outline-container-orgdf300bc" class="outline-3">
-<h3 id="orgdf300bc"><span class="section-number-3">1.8.</span> 為何分類重要？</h3>
+<div id="outline-container-org8df44d0" class="outline-3">
+<h3 id="org8df44d0"><span class="section-number-3">1.8.</span> 為何分類重要？</h3>
 <div class="outline-text-3" id="text-1-8">
 <p>
 不同型態的 PDE 有不同的數值性質：
@@ -627,12 +627,12 @@ Navier-Stokes 方程式為非線性二階偏微分方程，其分類依據具體
 </div>
 </div>
 </div>
-<div id="outline-container-org59edeff" class="outline-2">
-<h2 id="org59edeff"><span class="section-number-2">2.</span> 離散方法</h2>
+<div id="outline-container-orgdbd62b5" class="outline-2">
+<h2 id="orgdbd62b5"><span class="section-number-2">2.</span> 離散方法</h2>
 <div class="outline-text-2" id="text-2">
 </div>
-<div id="outline-container-org685299d" class="outline-3">
-<h3 id="org685299d"><span class="section-number-3">2.1.</span> 為何需要離散化？</h3>
+<div id="outline-container-orgc5b204a" class="outline-3">
+<h3 id="orgc5b204a"><span class="section-number-3">2.1.</span> 為何需要離散化？</h3>
 <div class="outline-text-3" id="text-2-1">
 <p>
 偏微分方程式是連續的，但電腦只能處理有限維度、有限精度的數據。我們以離散網格表示空間與時間變化，並用差分、積分、或插值等方法逼近導數。
@@ -643,19 +643,19 @@ Navier-Stokes 方程式為非線性二階偏微分方程，其分類依據具體
 </p>
 </div>
 </div>
-<div id="outline-container-org0f5420b" class="outline-3">
-<h3 id="org0f5420b"><span class="section-number-3">2.2.</span> 有限差分離散化（Finite Difference Discretization）</h3>
+<div id="outline-container-org4598d2a" class="outline-3">
+<h3 id="org4598d2a"><span class="section-number-3">2.2.</span> 有限差分離散化（Finite Difference Discretization）</h3>
 <div class="outline-text-3" id="text-2-2">
 <p>
 數值解 PDE 的第一步通常是將連續問題轉換為離散形式，並使用有限差分法 (finite difference method, FDM) 對時間與空間導數進行近似。
 </p>
 
 <p>
-以 Cartesian 座標系為例 (圖 <a href="#org0d3c2b5">7</a>)，使用均勻網格大小 \(\Delta x\)。假設網格節點為 \(x_{i-1}, x_i, x_{i+1}\)，其對應之 cell center 位於這些點上。而 cell interface 則位於 \(x_{i-1/2}, x_{i+1/2}\)。
+以 Cartesian 座標系為例 (圖 <a href="#org0eb14d9">7</a>)，使用均勻網格大小 \(\Delta x\)。假設網格節點為 \(x_{i-1}, x_i, x_{i+1}\)，其對應之 cell center 位於這些點上。而 cell interface 則位於 \(x_{i-1/2}, x_{i+1/2}\)。
 </p>
 
 
-<div id="org0d3c2b5" class="figure">
+<div id="org0eb14d9" class="figure">
 <p><img src="./figs/CartesianGrid.png" alt="CartesianGrid.png" width="600" />
 </p>
 <p><span class="figure-number">Figure 7: </span>Cartesian 網格。</p>
@@ -682,11 +682,11 @@ X(t) = X_0 + At \Rightarrow u(x,t) = u_0(x - At)
 </p>
 
 <p>
-這說明波形會以速度 \(A\) 向右 (若 \(A>0\)) 平移，而不改變其形狀，如圖 <a href="#org2e96814">8</a> 所示。
+這說明波形會以速度 \(A\) 向右 (若 \(A>0\)) 平移，而不改變其形狀，如圖 <a href="#org6d05c32">8</a> 所示。
 </p>
 
 
-<div id="org2e96814" class="figure">
+<div id="org6d05c32" class="figure">
 <p><img src="./figs/LinearAdvection1.png" alt="LinearAdvection1.png" width="600" />
 </p>
 <p><span class="figure-number">Figure 8: </span>線性對流方程式之特徵線。</p>
@@ -717,19 +717,19 @@ t_n = t_0 + n\Delta t,\quad n = 0, 1, 2, \dots
 </p>
 
 <p>
-代表在時間&#x2013;空間網格中編號為 \((i,n)\) 處的解，如圖 <a href="#org26d8b51">9</a>。
+代表在時間&#x2013;空間網格中編號為 \((i,n)\) 處的解，如圖 <a href="#org5d839d0">9</a>。
 </p>
 
 
-<div id="org26d8b51" class="figure">
+<div id="org5d839d0" class="figure">
 <p><img src="./figs/FDMGrid.png" alt="FDMGrid.png" width="600" />
 </p>
 <p><span class="figure-number">Figure 9: </span>均勻網格示意圖。</p>
 </div>
 </div>
 </div>
-<div id="outline-container-orgd394c99" class="outline-3">
-<h3 id="orgd394c99"><span class="section-number-3">2.3.</span> 常見離散方法比較</h3>
+<div id="outline-container-orgf1848c9" class="outline-3">
+<h3 id="orgf1848c9"><span class="section-number-3">2.3.</span> 常見離散方法比較</h3>
 <div class="outline-text-3" id="text-2-3">
 <p>
 以線性對流方程式為例：
@@ -741,8 +741,8 @@ t_n = t_0 + n\Delta t,\quad n = 0, 1, 2, \dots
 \]
 </p>
 </div>
-<div id="outline-container-org1e268aa" class="outline-4">
-<h4 id="org1e268aa"><span class="section-number-4">2.3.1.</span> FTCS (Forward-Time Central-Space)</h4>
+<div id="outline-container-org570af8d" class="outline-4">
+<h4 id="org570af8d"><span class="section-number-4">2.3.1.</span> FTCS (Forward-Time Central-Space)</h4>
 <div class="outline-text-4" id="text-2-3-1">
 <p>
 時間前進、空間中心差分法：
@@ -803,14 +803,14 @@ plt.savefig("FTCS_Method.png")
 </div>
 
 
-<div id="org3732548" class="figure">
+<div id="orgddfa7be" class="figure">
 <p><img src="./figs/FTCS_Method.png" alt="FTCS_Method.png" />
 </p>
 </div>
 </div>
 </div>
-<div id="outline-container-org3a911d4" class="outline-4">
-<h4 id="org3a911d4"><span class="section-number-4">2.3.2.</span> Lax-Friedrichs (LF) 方法</h4>
+<div id="outline-container-org573211b" class="outline-4">
+<h4 id="org573211b"><span class="section-number-4">2.3.2.</span> Lax-Friedrichs (LF) 方法</h4>
 <div class="outline-text-4" id="text-2-3-2">
 <p>
 \[
@@ -867,14 +867,14 @@ plt.savefig("L-F_Method.png")
 </div>
 
 
-<div id="orgf07a12d" class="figure">
+<div id="orgcbdd6f3" class="figure">
 <p><img src="./figs/L-F_Method.png" alt="L-F_Method.png" />
 </p>
 </div>
 </div>
 </div>
-<div id="outline-container-org092ba36" class="outline-4">
-<h4 id="org092ba36"><span class="section-number-4">2.3.3.</span> Upwind 方法（迎風格式）</h4>
+<div id="outline-container-org6b0cd84" class="outline-4">
+<h4 id="org6b0cd84"><span class="section-number-4">2.3.3.</span> Upwind 方法（迎風格式）</h4>
 <div class="outline-text-4" id="text-2-3-3">
 \begin{equation*}
 \frac{u_i^{n+1} - u_i^n}{\Delta t} =
@@ -932,14 +932,14 @@ plt.savefig("Upwind_Method.png")
 </div>
 
 
-<div id="org8a26714" class="figure">
+<div id="orgc28e4c1" class="figure">
 <p><img src="./figs/Upwind_Method.png" alt="Upwind_Method.png" />
 </p>
 </div>
 </div>
 </div>
-<div id="outline-container-org4dcd45b" class="outline-4">
-<h4 id="org4dcd45b"><span class="section-number-4">2.3.4.</span> Lax-Wendroff 方法</h4>
+<div id="outline-container-org0508691" class="outline-4">
+<h4 id="org0508691"><span class="section-number-4">2.3.4.</span> Lax-Wendroff 方法</h4>
 <div class="outline-text-4" id="text-2-3-4">
 <p>
 \[
@@ -1008,7 +1008,7 @@ plt.savefig("L-W_Method.png")
 </div>
 
 
-<div id="orgf644d03" class="figure">
+<div id="orgdbf047c" class="figure">
 <p><img src="./figs/L-W_Method.png" alt="L-W_Method.png" />
 </p>
 </div>
@@ -1016,15 +1016,15 @@ plt.savefig("L-W_Method.png")
 </div>
 </div>
 </div>
-<div id="outline-container-orgb447426" class="outline-2">
-<h2 id="orgb447426"><span class="section-number-2">3.</span> 有限體積法 (Finite Volume Method)</h2>
+<div id="outline-container-org0da359f" class="outline-2">
+<h2 id="org0da359f"><span class="section-number-2">3.</span> 有限體積法 (Finite Volume Method)</h2>
 <div class="outline-text-2" id="text-3">
 </div>
-<div id="outline-container-org399db4b" class="outline-3">
-<h3 id="org399db4b"><span class="section-number-3">3.1.</span> FVM vs. FDM</h3>
+<div id="outline-container-org95e8794" class="outline-3">
+<h3 id="org95e8794"><span class="section-number-3">3.1.</span> FVM vs. FDM</h3>
 <div class="outline-text-3" id="text-3-1">
 <p>
-有限體積法 (Finite Volume Method) 使用積分的形式來滿足守衡律 (圖 <a href="#org45af9a5">10</a>):
+有限體積法 (Finite Volume Method) 使用積分的形式來滿足守衡律 (圖 <a href="#org53c6244">10</a>):
 </p>
 
 <p>
@@ -1034,18 +1034,18 @@ U_i^n = \frac{1}{\Delta x}\int_{x_{i-1/2}}^{x_{i+1/2}} u(x, t_n)\,dx
 </p>
 
 
-<div id="org45af9a5" class="figure">
+<div id="org53c6244" class="figure">
 <p><img src="./figs/FVM_FDM.png" alt="FVM_FDM.png" width="600" />
 </p>
 <p><span class="figure-number">Figure 10: </span>FVM 與 FDM 的比較。</p>
 </div>
 
 <p>
-在有限體積法中，物理量（例如密度、動量、能量等）通常定義在 cell center，而 flux（通量）則定義在 cell interface。對於一純量守恆通式 \(\partial_t u + \partial_x f(u)=0\) 而言，其離散方式為 (圖 <a href="#orgf9f6eb8">11</a>)：
+在有限體積法中，物理量（例如密度、動量、能量等）通常定義在 cell center，而 flux（通量）則定義在 cell interface。對於一純量守恆通式 \(\partial_t u + \partial_x f(u)=0\) 而言，其離散方式為 (圖 <a href="#org838edb2">11</a>)：
 </p>
 
 
-<div id="orgf9f6eb8" class="figure">
+<div id="org838edb2" class="figure">
 <p><img src="./figs/FVMGrid.png" alt="FVMGrid.png" width="600" />
 </p>
 <p><span class="figure-number">Figure 11: </span>FVM 的離散方式。</p>
@@ -1053,12 +1053,12 @@ U_i^n = \frac{1}{\Delta x}\int_{x_{i-1/2}}^{x_{i+1/2}} u(x, t_n)\,dx
 </div>
 </div>
 </div>
-<div id="outline-container-org086aec9" class="outline-2">
-<h2 id="org086aec9"><span class="section-number-2">4.</span> CFL 條件之實例說明</h2>
+<div id="outline-container-org90073ed" class="outline-2">
+<h2 id="org90073ed"><span class="section-number-2">4.</span> CFL 條件之實例說明</h2>
 <div class="outline-text-2" id="text-4">
 </div>
-<div id="outline-container-orgb9c2146" class="outline-3">
-<h3 id="orgb9c2146"><span class="section-number-3">4.1.</span> CFL 條件（Courant-Friedrichs-Lewy Condition）</h3>
+<div id="outline-container-org97e8123" class="outline-3">
+<h3 id="org97e8123"><span class="section-number-3">4.1.</span> CFL 條件（Courant-Friedrichs-Lewy Condition）</h3>
 <div class="outline-text-3" id="text-4-1">
 <p>
 CFL 條件為數值穩定性的一項基本準則。
@@ -1091,19 +1091,19 @@ C = \frac{A \Delta t}{\Delta x} \leq 1
 
 <p>
 其中 \(C\) 稱為 Courant number (或 CFL number)。若 \(C > 1\)，則會導致不穩定，數值結果無法收斂。
-如圖 <a href="#orge5af399">12</a> 所示，\(\Delta t\) 必須足夠小，如此資訊才不會在一個時步中傳遞超過一個網格。
+如圖 <a href="#org086f9f2">12</a> 所示，\(\Delta t\) 必須足夠小，如此資訊才不會在一個時步中傳遞超過一個網格。
 </p>
 
 
-<div id="orge5af399" class="figure">
+<div id="org086f9f2" class="figure">
 <p><img src="./figs/CFL_grid.png" alt="CFL_grid.png" width="600" />
 </p>
 <p><span class="figure-number">Figure 12: </span>Courant number 的意義。</p>
 </div>
 </div>
 </div>
-<div id="outline-container-org1908efc" class="outline-3">
-<h3 id="org1908efc"><span class="section-number-3">4.2.</span> 一維對流問題</h3>
+<div id="outline-container-org78fd7cf" class="outline-3">
+<h3 id="org78fd7cf"><span class="section-number-3">4.2.</span> 一維對流問題</h3>
 <div class="outline-text-3" id="text-4-2">
 <p>
 為了更具體了解 CFL 條件的實際意義，以下透過一個簡單的一維線性對流問題，說明不同 CFL 數值下的數值解行為。
@@ -1129,8 +1129,8 @@ C = \frac{A \Delta t}{\Delta x} \leq 1
 </p>
 </div>
 </div>
-<div id="outline-container-org6e0ee2d" class="outline-3">
-<h3 id="org6e0ee2d"><span class="section-number-3">4.3.</span> 數值方法</h3>
+<div id="outline-container-org12df736" class="outline-3">
+<h3 id="org12df736"><span class="section-number-3">4.3.</span> 數值方法</h3>
 <div class="outline-text-3" id="text-4-3">
 <p>
 使用 FTBS（Forward Time, Backward Space）方法，即一階 upwind 顯式格式：
@@ -1157,8 +1157,8 @@ C = \frac{a \Delta t}{\Delta x} \leq 1
 </p>
 </div>
 </div>
-<div id="outline-container-org603f2aa" class="outline-3">
-<h3 id="org603f2aa"><span class="section-number-3">4.4.</span> Python 程式碼範例</h3>
+<div id="outline-container-org3d96d44" class="outline-3">
+<h3 id="org3d96d44"><span class="section-number-3">4.4.</span> Python 程式碼範例</h3>
 <div class="outline-text-3" id="text-4-4">
 <div class="org-src-container">
 <pre class="src src-python">import numpy as np
@@ -1221,20 +1221,20 @@ plt.savefig("FVM_CFL_Error.png")
 </div>
 
 
-<div id="orgb1e0150" class="figure">
+<div id="org84c29b4" class="figure">
 <p><img src="./figs/FVM_CFL.png" alt="FVM_CFL.png" />
 </p>
 </div>
 
 
-<div id="org9a49273" class="figure">
+<div id="org61499b3" class="figure">
 <p><img src="./figs/FVM_CFL_Error.png" alt="FVM_CFL_Error.png" />
 </p>
 </div>
 </div>
 </div>
-<div id="outline-container-org69f4c58" class="outline-3">
-<h3 id="org69f4c58"><span class="section-number-3">4.5.</span> 討論</h3>
+<div id="outline-container-orgedf7feb" class="outline-3">
+<h3 id="orgedf7feb"><span class="section-number-3">4.5.</span> 討論</h3>
 <div class="outline-text-3" id="text-4-5">
 <p>
 為何在 FTBS 方法中，CFL 越小誤差越大？
@@ -1244,8 +1244,8 @@ plt.savefig("FVM_CFL_Error.png")
 原因關鍵：數值擴散的大小與 CFL 成正比。
 </p>
 </div>
-<div id="outline-container-orga616fe6" class="outline-4">
-<h4 id="orga616fe6"><span class="section-number-4">4.5.1.</span> 一階 Upwind/FTBS 方法的誤差形式</h4>
+<div id="outline-container-org6f7f635" class="outline-4">
+<h4 id="org6f7f635"><span class="section-number-4">4.5.1.</span> 一階 Upwind/FTBS 方法的誤差形式</h4>
 <div class="outline-text-4" id="text-4-5-1">
 <p>
 對於線性對流方程 \( \frac{\partial u}{\partial t} + a \frac{\partial u}{\partial x} = 0 \)，FTBS 方法的離散式為：
@@ -1279,8 +1279,8 @@ u_i^{n+1} = u_i^n - \frac{a \Delta t}{\Delta x}(u_i^n - u_{i-1}^n)
 </p>
 </div>
 </div>
-<div id="outline-container-orgb72b910" class="outline-4">
-<h4 id="orgb72b910"><span class="section-number-4">4.5.2.</span> 結論</h4>
+<div id="outline-container-org774d93c" class="outline-4">
+<h4 id="org774d93c"><span class="section-number-4">4.5.2.</span> 結論</h4>
 <div class="outline-text-4" id="text-4-5-2">
 <ul class="org-ul">
 <li>當 <b><b>CFL 趨近 1</b></b> 時：
@@ -1330,8 +1330,8 @@ u_i^{n+1} = u_i^n - \frac{a \Delta t}{\Delta x}(u_i^n - u_{i-1}^n)
 </table>
 </div>
 </div>
-<div id="outline-container-org9595357" class="outline-4">
-<h4 id="org9595357"><span class="section-number-4">4.5.3.</span> 延伸問題</h4>
+<div id="outline-container-org1fa9fc8" class="outline-4">
+<h4 id="org1fa9fc8"><span class="section-number-4">4.5.3.</span> 延伸問題</h4>
 <div class="outline-text-4" id="text-4-5-3">
 <ul class="org-ul">
 <li>這也說明了: <b><b>"穩定 ≠ 精確"</b></b> ，穩定只確保不發散，但數值擴散會拖垮解析度。</li>
@@ -1344,8 +1344,8 @@ u_i^{n+1} = u_i^n - \frac{a \Delta t}{\Delta x}(u_i^n - u_{i-1}^n)
 </div>
 </div>
 </div>
-<div id="outline-container-orge2e193f" class="outline-3">
-<h3 id="orge2e193f"><span class="section-number-3">4.6.</span> FTBS 數值擴散項之推導</h3>
+<div id="outline-container-org84118ce" class="outline-3">
+<h3 id="org84118ce"><span class="section-number-3">4.6.</span> FTBS 數值擴散項之推導</h3>
 <div class="outline-text-3" id="text-4-6">
 <p>
 目標：從 FTBS 離散式：
@@ -1361,8 +1361,8 @@ u_i^{n+1} = u_i^n - \frac{a \Delta t}{\Delta x} (u_i^n - u_{i-1}^n)
 \]
 </p>
 </div>
-<div id="outline-container-org1a989a6" class="outline-4">
-<h4 id="org1a989a6"><span class="section-number-4">4.6.1.</span> 步驟 1：泰勒展開時間與空間項</h4>
+<div id="outline-container-org8c8f11e" class="outline-4">
+<h4 id="org8c8f11e"><span class="section-number-4">4.6.1.</span> 步驟 1：泰勒展開時間與空間項</h4>
 <div class="outline-text-4" id="text-4-6-1">
 <p>
 時間方向（LHS）：
@@ -1405,8 +1405,8 @@ u_i^n - u_{i-1}^n = \Delta x \frac{\partial u}{\partial x} - \frac{\Delta x^2}{2
 </p>
 </div>
 </div>
-<div id="outline-container-orgb671085" class="outline-4">
-<h4 id="orgb671085"><span class="section-number-4">4.6.2.</span> 步驟 2：代入 FTBS 離散式</h4>
+<div id="outline-container-orgae22fe9" class="outline-4">
+<h4 id="orgae22fe9"><span class="section-number-4">4.6.2.</span> 步驟 2：代入 FTBS 離散式</h4>
 <div class="outline-text-4" id="text-4-6-2">
 <p>
 \[
@@ -1425,8 +1425,8 @@ u(x_i, t) + \Delta t \frac{\partial u}{\partial t} + \cdots = u(x_i, t) - \frac{
 </p>
 </div>
 </div>
-<div id="outline-container-org6a8c916" class="outline-4">
-<h4 id="org6a8c916"><span class="section-number-4">4.6.3.</span> 結論：Modified Equation</h4>
+<div id="outline-container-org3ae65c8" class="outline-4">
+<h4 id="org3ae65c8"><span class="section-number-4">4.6.3.</span> 結論：Modified Equation</h4>
 <div class="outline-text-4" id="text-4-6-3">
 <p>
 \[
@@ -1445,8 +1445,8 @@ u(x_i, t) + \Delta t \frac{\partial u}{\partial t} + \cdots = u(x_i, t) - \frac{
 </ul>
 </div>
 </div>
-<div id="outline-container-org87ee59e" class="outline-4">
-<h4 id="org87ee59e"><span class="section-number-4">4.6.4.</span> 小結</h4>
+<div id="outline-container-orgb396d86" class="outline-4">
+<h4 id="orgb396d86"><span class="section-number-4">4.6.4.</span> 小結</h4>
 <div class="outline-text-4" id="text-4-6-4">
 <ul class="org-ul">
 <li>FTBS 是顯式、一階、穩定的 upwind 法，但伴隨「內建」擴散項</li>
@@ -1457,20 +1457,20 @@ u(x_i, t) + \Delta t \frac{\partial u}{\partial t} + \cdots = u(x_i, t) - \frac{
 </div>
 </div>
 </div>
-<div id="outline-container-org7c52113" class="outline-2">
-<h2 id="org7c52113"><span class="section-number-2">5.</span> 教學影片</h2>
+<div id="outline-container-orgfaf8549" class="outline-2">
+<h2 id="orgfaf8549"><span class="section-number-2">5.</span> 教學影片</h2>
 <div class="outline-text-2" id="text-5">
 <ul class="org-ul">
 <li>PDE 分類、FVM 與 CFL condition 簡介： <a href="https://youtu.be/uHxcrdPVDvA?si=wWwsVJgC1Jj6-BGu">YouTube link</a></li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org15defee" class="outline-2">
-<h2 id="org15defee"><span class="section-number-2">6.</span> FVM 進階 (待修訂)</h2>
+<div id="outline-container-orged52db1" class="outline-2">
+<h2 id="orged52db1"><span class="section-number-2">6.</span> FVM 進階 (待修訂)</h2>
 <div class="outline-text-2" id="text-6">
 </div>
-<div id="outline-container-org1de06b6" class="outline-3">
-<h3 id="org1de06b6"><span class="section-number-3">6.1.</span> Godunov 方法概述（Godunov Method）</h3>
+<div id="outline-container-org5033734" class="outline-3">
+<h3 id="org5033734"><span class="section-number-3">6.1.</span> Godunov 方法概述（Godunov Method）</h3>
 <div class="outline-text-3" id="text-6-1">
 <p>
 Godunov 方法是有限體積法的一種核心演算法，由 S. K. Godunov 於 1959 年提出，最初用於解決氣體動力學中的非線性守恆律問題。
@@ -1511,8 +1511,8 @@ Godunov 方法是有限體積法的一種核心演算法，由 S. K. Godunov 於
 這三步驟構成了一個完整的 time step。
 </p>
 </div>
-<div id="outline-container-org62de378" class="outline-4">
-<h4 id="org62de378"><span class="section-number-4">6.1.1.</span> 特點與優點：**</h4>
+<div id="outline-container-orgfb4609c" class="outline-4">
+<h4 id="orgfb4609c"><span class="section-number-4">6.1.1.</span> 特點與優點：**</h4>
 <div class="outline-text-4" id="text-6-1-1">
 <ul class="org-ul">
 <li>對震波、接觸不連續有良好解析能力。</li>
@@ -1521,16 +1521,16 @@ Godunov 方法是有限體積法的一種核心演算法，由 S. K. Godunov 於
 </ul>
 </div>
 </div>
-<div id="outline-container-org3600b6b" class="outline-4">
-<h4 id="org3600b6b"><span class="section-number-4">6.1.2.</span> 低階情況：**</h4>
+<div id="outline-container-orgca0fd49" class="outline-4">
+<h4 id="orgca0fd49"><span class="section-number-4">6.1.2.</span> 低階情況：**</h4>
 <div class="outline-text-4" id="text-6-1-2">
 <p>
 若使用 piecewise constant 重建（又稱 donor cell method），Godunov 方法在解線性對流方程時與 upwind 方法一致。
 </p>
 </div>
 </div>
-<div id="outline-container-org175fdab" class="outline-4">
-<h4 id="org175fdab"><span class="section-number-4">6.1.3.</span> 實作考量：**</h4>
+<div id="outline-container-org9c7c23f" class="outline-4">
+<h4 id="org9c7c23f"><span class="section-number-4">6.1.3.</span> 實作考量：**</h4>
 <div class="outline-text-4" id="text-6-1-3">
 <ul class="org-ul">
 <li>解 Riemann 問題通常不需完全精確，僅需近似解（approximate Riemann solvers）即可。</li>
@@ -1544,8 +1544,8 @@ Godunov 方法是有限體積法的一種核心演算法，由 S. K. Godunov 於
 </div>
 </div>
 </div>
-<div id="outline-container-org61bcaa4" class="outline-3">
-<h3 id="org61bcaa4"><span class="section-number-3">6.2.</span> 提升精度的方法（Toward Higher Order Accuracy）</h3>
+<div id="outline-container-org6eb56bf" class="outline-3">
+<h3 id="org6eb56bf"><span class="section-number-3">6.2.</span> 提升精度的方法（Toward Higher Order Accuracy）</h3>
 <div class="outline-text-3" id="text-6-2">
 <p>
 為了提升 Godunov 方法的精度，我們可以改採較高階的函數重建，例如：
@@ -1577,8 +1577,8 @@ Godunov 方法是有限體積法的一種核心演算法，由 S. K. Godunov 於
 </ul>
 </div>
 </div>
-<div id="outline-container-org05185fd" class="outline-3">
-<h3 id="org05185fd"><span class="section-number-3">6.3.</span> 說明補充：多維問題中的 CFL 條件**</h3>
+<div id="outline-container-org3caa8b3" class="outline-3">
+<h3 id="org3caa8b3"><span class="section-number-3">6.3.</span> 說明補充：多維問題中的 CFL 條件**</h3>
 <div class="outline-text-3" id="text-6-3">
 <p>
 在二維、三維問題中，不同方向皆有訊息傳遞速度，應取所有方向的最大波速來決定時間步：
@@ -1607,8 +1607,8 @@ Godunov 方法是有限體積法的一種核心演算法，由 S. K. Godunov 於
 </p>
 </div>
 </div>
-<div id="outline-container-orgf4ae359" class="outline-3">
-<h3 id="orgf4ae359"><span class="section-number-3">6.4.</span> 非線性守恆律：以 Burgers' 方程為例（Nonlinear Conservation Law）</h3>
+<div id="outline-container-org6cc2862" class="outline-3">
+<h3 id="org6cc2862"><span class="section-number-3">6.4.</span> 非線性守恆律：以 Burgers' 方程為例（Nonlinear Conservation Law）</h3>
 <div class="outline-text-3" id="text-6-4">
 <p>
 線性方程的特性在於特徵線不交會，解為平移變化；而非線性守恆律的特點在於特徵線會交會，形成震波、激波等現象。
@@ -1634,8 +1634,8 @@ Godunov 方法是有限體積法的一種核心演算法，由 S. K. Godunov 於
 \]
 </p>
 </div>
-<div id="outline-container-orgb79bf24" class="outline-4">
-<h4 id="orgb79bf24"><span class="section-number-4">6.4.1.</span> 特性與物理解釋：**</h4>
+<div id="outline-container-orge6fdd6d" class="outline-4">
+<h4 id="orge6fdd6d"><span class="section-number-4">6.4.1.</span> 特性與物理解釋：**</h4>
 <div class="outline-text-4" id="text-6-4-1">
 <ul class="org-ul">
 <li>初始速度場的高峰會以較快速度傳播，因此在某時刻會與較慢點交會，形成震波（shock）。</li>
@@ -1643,8 +1643,8 @@ Godunov 方法是有限體積法的一種核心演算法，由 S. K. Godunov 於
 </ul>
 </div>
 </div>
-<div id="outline-container-orgb07f12b" class="outline-4">
-<h4 id="orgb07f12b"><span class="section-number-4">6.4.2.</span> 解法：Godunov 方法的應用：**</h4>
+<div id="outline-container-org6274c4b" class="outline-4">
+<h4 id="org6274c4b"><span class="section-number-4">6.4.2.</span> 解法：Godunov 方法的應用：**</h4>
 <div class="outline-text-4" id="text-6-4-2">
 <p>
 對於此非線性守恆方程，我們可使用 Godunov 方法：
@@ -1682,8 +1682,8 @@ Godunov 方法是有限體積法的一種核心演算法，由 S. K. Godunov 於
 </ol>
 </div>
 </div>
-<div id="outline-container-org3f5fdad" class="outline-4">
-<h4 id="org3f5fdad"><span class="section-number-4">6.4.3.</span> 初始條件示例：**</h4>
+<div id="outline-container-org9f2f650" class="outline-4">
+<h4 id="org9f2f650"><span class="section-number-4">6.4.3.</span> 初始條件示例：**</h4>
 <div class="outline-text-4" id="text-6-4-3">
 <p>
 在 \([0,1]\) 區間上設：
@@ -1704,8 +1704,8 @@ Godunov 方法是有限體積法的一種核心演算法，由 S. K. Godunov 於
 </p>
 </div>
 </div>
-<div id="outline-container-org2139c1b" class="outline-4">
-<h4 id="org2139c1b"><span class="section-number-4">6.4.4.</span> 觀察重點：**</h4>
+<div id="outline-container-orgd4caafe" class="outline-4">
+<h4 id="orgd4caafe"><span class="section-number-4">6.4.4.</span> 觀察重點：**</h4>
 <div class="outline-text-4" id="text-6-4-4">
 <ul class="org-ul">
 <li>若用高階格式但無斜率限制器，容易產生振盪。</li>
@@ -1722,7 +1722,7 @@ Godunov 方法是有限體積法的一種核心演算法，由 S. K. Godunov 於
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: Meng-Yu Lin</p>
-<p class="date">Created: 2026-12-22 二 18:07</p>
+<p class="date">Created: 2026-12-22 二 18:15</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

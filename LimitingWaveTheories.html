@@ -3,22 +3,22 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-22 二 18:07 -->
+<!-- 2026-12-22 二 18:15 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Water Waves</title>
 <meta name="author" content="Meng-Yu Lin" />
 <meta name="generator" content="Org Mode" />
-<link rel="stylesheet" type="text/css" href="https://fniessen.github.io/org-html-themes/src/readtheorg_theme/css/htmlize.css"/>
-<link rel="stylesheet" type="text/css" href="https://fniessen.github.io/org-html-themes/src/readtheorg_theme/css/readtheorg.css"/>
-<link rel="stylesheet" type="text/css" href="https://fniessen.github.io/org-html-themes/src/readtheorg_theme/css/code-copy.css"/>
-<link rel="stylesheet" type="text/css" href="src/readtheorg_theme/css/search.css"/>
+<link rel="stylesheet" type="text/css" href="https://fniessen.github.io/org-html-themes/src/readtheorg/css/htmlize.css"/>
+<link rel="stylesheet" type="text/css" href="https://fniessen.github.io/org-html-themes/src/readtheorg/css/readtheorg.css"/>
+<link rel="stylesheet" type="text/css" href="https://fniessen.github.io/org-html-themes/src/readtheorg/css/code-copy.css"/>
+<link rel="stylesheet" type="text/css" href="https://fniessen.github.io/org-html-themes/src/readtheorg/css/search.css"/>
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
 <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/js/bootstrap.min.js"></script>
-<script type="text/javascript" src="https://fniessen.github.io/org-html-themes/src/lib/js/jquery.stickytableheaders.min.js"></script>
-<script type="text/javascript" src="https://fniessen.github.io/org-html-themes/src/readtheorg_theme/js/search.js"></script>
-<script type="text/javascript" src="https://fniessen.github.io/org-html-themes/src/readtheorg_theme/js/readtheorg.js"></script>
-<script type="text/javascript" src="https://fniessen.github.io/org-html-themes/src/readtheorg_theme/js/code-copy.js"></script>
+<script type="text/javascript" src="https://fniessen.github.io/org-html-themes/src/vendor/stickytableheaders/jquery.stickytableheaders.min.js"></script>
+<script type="text/javascript" src="https://fniessen.github.io/org-html-themes/src/readtheorg/js/search.js"></script>
+<script type="text/javascript" src="https://fniessen.github.io/org-html-themes/src/readtheorg/js/readtheorg.js"></script>
+<script type="text/javascript" src="https://fniessen.github.io/org-html-themes/src/readtheorg/js/code-copy.js"></script>
 <script>
   window.MathJax = {
     tex: {
@@ -63,15 +63,15 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orgbf39b8c">1. Limits of Wave Theories (Matlab Code)</a>
+<li><a href="#org77d56e7">1. Limits of Wave Theories (Matlab Code)</a>
 <ul>
-<li><a href="#org2c08d3b">1.1. Graph proposed by Le Méhauté</a></li>
-<li><a href="#org8f87eea">1.2. Matlab code</a>
+<li><a href="#orgdd45dfa">1.1. Graph proposed by Le Méhauté</a></li>
+<li><a href="#orgf2b82e7">1.2. Matlab code</a>
 <ul>
-<li><a href="#orgc534582">1.2.1. Source</a></li>
-<li><a href="#org7fcc90e">1.2.2. Brief introduction of the code</a></li>
-<li><a href="#org38ba038">1.2.3. Notes</a></li>
-<li><a href="#org542525a">1.2.4. Result</a></li>
+<li><a href="#orga2f1de4">1.2.1. Source</a></li>
+<li><a href="#org28049ad">1.2.2. Brief introduction of the code</a></li>
+<li><a href="#org9956658">1.2.3. Notes</a></li>
+<li><a href="#org193a436">1.2.4. Result</a></li>
 </ul>
 </li>
 </ul>
@@ -79,39 +79,39 @@
 </ul>
 </div>
 </div>
-<div id="outline-container-orgbf39b8c" class="outline-2">
-<h2 id="orgbf39b8c"><span class="section-number-2">1.</span> Limits of Wave Theories (Matlab Code)</h2>
+<div id="outline-container-org77d56e7" class="outline-2">
+<h2 id="org77d56e7"><span class="section-number-2">1.</span> Limits of Wave Theories (Matlab Code)</h2>
 <div class="outline-text-2" id="text-1">
 </div>
-<div id="outline-container-org2c08d3b" class="outline-3">
-<h3 id="org2c08d3b"><span class="section-number-3">1.1.</span> Graph proposed by Le Méhauté</h3>
+<div id="outline-container-orgdd45dfa" class="outline-3">
+<h3 id="orgdd45dfa"><span class="section-number-3">1.1.</span> Graph proposed by Le Méhauté</h3>
 <div class="outline-text-3" id="text-1-1">
 <p>
-Fig. <a href="#org307f63b">2</a> shows the graph proposed by Le Méhauté indicating the validity of various wave theories. 
+Fig. <a href="#org5007dd2">2</a> shows the graph proposed by Le Méhauté indicating the validity of various wave theories. 
 </p>
 
 
-<div id="orgff11a4e" class="figure">
+<div id="org247266e" class="figure">
 <p><img src="./figs/LimitsWaveTheories.png" alt="LimitsWaveTheories.png" width="600" />
 </p>
 <p><span class="figure-number">Figure 1: </span>Limits of validity for various wave theories (Le Méhauté, B., 2013. An introduction to hydrodynamics and water waves. Springer Science &amp; Business Media, p. 205).</p>
 </div>
 </div>
 </div>
-<div id="outline-container-org8f87eea" class="outline-3">
-<h3 id="org8f87eea"><span class="section-number-3">1.2.</span> Matlab code</h3>
+<div id="outline-container-orgf2b82e7" class="outline-3">
+<h3 id="orgf2b82e7"><span class="section-number-3">1.2.</span> Matlab code</h3>
 <div class="outline-text-3" id="text-1-2">
 </div>
-<div id="outline-container-orgc534582" class="outline-4">
-<h4 id="orgc534582"><span class="section-number-4">1.2.1.</span> Source</h4>
+<div id="outline-container-orga2f1de4" class="outline-4">
+<h4 id="orga2f1de4"><span class="section-number-4">1.2.1.</span> Source</h4>
 <div class="outline-text-4" id="text-1-2-1">
 <p>
 Brooklynn Byford (2023). Non-Linear Wave Solver Function (<a href="https://www.mathworks.com/matlabcentral/fileexchange/67106-non-linear-wave-solver-function">https://www.mathworks.com/matlabcentral/fileexchange/67106-non-linear-wave-solver-function</a>), MATLAB Central File Exchange. Retrieved February 23, 2023.
 </p>
 </div>
 </div>
-<div id="outline-container-org7fcc90e" class="outline-4">
-<h4 id="org7fcc90e"><span class="section-number-4">1.2.2.</span> Brief introduction of the code</h4>
+<div id="outline-container-org28049ad" class="outline-4">
+<h4 id="org28049ad"><span class="section-number-4">1.2.2.</span> Brief introduction of the code</h4>
 <div class="outline-text-4" id="text-1-2-2">
 <p>
 The source code and the corresponding data files can be downloaded <a href="https://www.dropbox.com/s/x0x8ey70o9awg6a/NonLinearWaveSolver.zip?dl=0">here</a>.
@@ -143,8 +143,8 @@ function[graph,xpoint,ypoint]= NonLinearWaveSolver(height,period,depth)
 </div>
 </div>
 </div>
-<div id="outline-container-org38ba038" class="outline-4">
-<h4 id="org38ba038"><span class="section-number-4">1.2.3.</span> Notes</h4>
+<div id="outline-container-org9956658" class="outline-4">
+<h4 id="org9956658"><span class="section-number-4">1.2.3.</span> Notes</h4>
 <div class="outline-text-4" id="text-1-2-3">
 <ol class="org-ol">
 <li>The original code is with BG units, and has been modified into SI units.</li>
@@ -168,11 +168,11 @@ Outputs are
 </ol>
 </div>
 </div>
-<div id="outline-container-org542525a" class="outline-4">
-<h4 id="org542525a"><span class="section-number-4">1.2.4.</span> Result</h4>
+<div id="outline-container-org193a436" class="outline-4">
+<h4 id="org193a436"><span class="section-number-4">1.2.4.</span> Result</h4>
 <div class="outline-text-4" id="text-1-2-4">
 
-<div id="org307f63b" class="figure">
+<div id="org5007dd2" class="figure">
 <p><img src="./figs/matlab_limits_waves.png" alt="matlab_limits_waves.png" width="600" />
 </p>
 <p><span class="figure-number">Figure 2: </span>Limits of validity for various wave theories.</p>
@@ -184,7 +184,7 @@ Outputs are
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: Meng-Yu Lin</p>
-<p class="date">Created: 2026-12-22 二 18:07</p>
+<p class="date">Created: 2026-12-22 二 18:15</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>
